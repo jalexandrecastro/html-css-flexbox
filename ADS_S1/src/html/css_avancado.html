@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Relatório</title>
+    <link rel="stylesheet" href="../css/style_avancado.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Relatório de Usuários</h1>
+        <p class="subtitle">Análise detalhada de atividade recente</p>
+      </header>
+
+      <section class="article">
+        <h2>Resumo</h2>
+        <p>
+          Este relatório apresenta dados relevantes sobre o comportamento dos
+          usuários. A análise foi realizada considerando múltiplas variáveis...
+        </p>
+      </section>
+
+      <section class="form-section">
+        <h2>Filtro</h2>
+
+        <form>
+          <div class="field">
+            <label>Nome</label>
+            <input type="text" placeholder="Digite o nome" />
+          </div>
+
+          <div class="field">
+            <label>Status</label>
+            <select>
+              <option>Ativo</option>
+              <option>Inativo</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Data</label>
+            <input type="date" />
+          </div>
+
+          <button type="submit" disabled>Discovery</button>
+        </form>
+      </section>
+
+      <section class="table-section">
+        <h2>Resultados</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Status</th>
+              <th>Data</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ana</td>
+              <td>Ativo</td>
+              <td>02/01/2026</td>
+            </tr>
+            <tr>
+              <td>Lucas</td>
+              <td>Inativo</td>
+              <td>03/01/2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </body>
+</html>

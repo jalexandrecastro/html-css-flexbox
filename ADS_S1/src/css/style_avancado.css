@@ -1,0 +1,206 @@
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --success-color: #28a745;
+  --danger-color: #e83e8c;
+}
+
+/* =========================
+   RESET E BASE
+========================= */
+
+body {
+  font-family:
+    "Segoe UI", Roboto, sans-serif; /* "Segoe UI" para um visual moderno e limpo*/
+  line-height: 1.6; /* Line-height de 1.6 para melhor legibilidade */
+  letter-spacing: 0.3px; /* Letter-spacing de 0.3px para um toque de sofisticação */
+  background: linear-gradient(
+    135deg,
+    #eef2f7,
+    #dce3ec
+  ); /* Background com gradiente suave para um visual mais agradável */
+  color: #333; /* Cor do texto #333 para bom contraste */
+  padding: 40px 16px; /* Padding de 40px 16px para espaçamento confortável em telas menores */
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+  max-width: 900px; /* Largura máxima de 900px para manter o conteúdo centralizado e legível */
+  margin: 0 auto; /* Centraliza o container horizontalmente */
+  background: #fff; /* Fundo branco para contraste com o background */
+  padding: 32px; /* Padding interno de 32px para espaçamento confortável */
+  border-radius: 12px; /* Bordas arredondadas de 12px para um visual moderno */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08); /* Sombra suave para profundidade */
+}
+
+/* =========================
+   HEADER
+========================= */
+header h1 {
+  font-size: 28px; /* Tamanho da fonte do cabeçalho principal */
+  font-weight: 700; /* Peso da fonte 700 para destaque */
+  margin-bottom: 4px; /* Espaçamento inferior de 4px */
+}
+
+header .subtitle {
+  font-size: 14px; /* Tamanho da fonte do subtítulo */
+  color: #777; /* Cor do subtítulo */
+  margin-bottom: 24px; /* Espaçamento inferior de 24px */
+}
+
+/* =========================
+   ARTIGO
+========================= */
+.article h2 {
+  font-size: 20px; /* Tamanho da fonte do título do artigo */
+  margin-bottom: 8px; /* Espaçamento inferior de 8px */
+}
+
+.article p {
+  font-size: 15px; /* Tamanho da fonte do parágrafo */
+  color: #555; /* Cor do texto do parágrafo */
+  margin-bottom: 24px; /* Espaçamento inferior de 24px */
+  text-align: justify; /* Justifica o texto para melhor legibilidade */
+}
+
+/* =========================
+   FORMULÁRIO
+========================= */
+.form-section h2 {
+  margin-bottom: 16px; /* Espaçamento inferior de 16px para separar do formulário */
+}
+
+.form-section form {
+  display: flex; /* Exibe o formulário como flex container (permite alinhamento flexível dos campos) */
+  flex-wrap: wrap; /* Permite que os itens do formulário quebrem para a próxima linha */
+  gap: 20px; /* Espaçamento entre os campos do formulário */
+  margin-bottom: 24px; /* Espaçamento inferior de 24px */
+}
+
+/* combinador direto */
+.form-section form > .field {
+  flex: 1 1 250px; /* Flex-grow 1 (cresce a medida que o espaço disponível aumenta), flex-shrink 1 (encolhe quando o espaço disponível diminui), flex-basis 250px (tamanho base) para campos responsivos */
+  display: flex; /* Exibe o campo como flex container */
+  flex-direction: column; /* Alinha os elementos do campo em coluna */
+}
+
+/* label */
+.field label {
+  font-size: 13px; /* Tamanho da fonte do label */
+  margin-bottom: 6px; /* Espaçamento inferior de 6px */
+  color: #666; /* Cor do texto do label */
+}
+
+/* inputs */
+.field input,
+.field select {
+  padding: 8px 4px; /* Padding interno de 8px 4px */
+  font-size: 14px; /* Tamanho da fonte dos inputs */
+  border: none; /* Remove borda padrão */
+  border-bottom: 2px solid #ccc; /* Adiciona borda inferior */
+  background: transparent; /* Fundo transparente */
+  transition: all 0.3s ease; /* Transição suave para todas as propriedades */
+}
+
+/* seletor de atributo */
+input[type="date"] {
+  color: #666; /* Cor do texto para inputs de data */
+}
+
+/* foco */
+.field input:focus,
+.field select:focus {
+  outline: none; /* Remove o contorno padrão ao focar */
+  border-bottom-color: #007bff; /* Cor da borda inferior ao focar */
+}
+
+/* pseudo-classe avançada */
+.field input:not(:placeholder-shown) {
+  border-bottom-color: #28a745; /* Cor da borda inferior para inputs preenchidos */
+}
+
+/* =========================
+   BOTÃO
+========================= */
+button {
+  padding: 10px 20px; /* Padding interno do botão */
+  border: none; /* Remove borda padrão */
+  background: var(--primary-color); /* Cor de fundo do botão */
+  color: white; /* Cor do texto do botão */
+  font-size: 14px; /* Tamanho da fonte do botão */
+  border-radius: 15px; /* Bordas arredondadas do botão */
+  cursor: pointer; /* Cursor pointer ao passar o mouse */
+  position: relative; /* Posição relativa para pseudo-elementos */
+  overflow: hidden; /* Esconde overflow para efeitos */
+  transition: background 0.3s ease; /* Transição suave para a cor de fundo */
+}
+
+button:disabled {
+  background-color: #e0e0e0; /* Cinza claro */
+  color: #333333; /* Texto cinza médio */
+  border: 1px solid #cccccc;
+  cursor: not-allowed; /* Indica que não é clicável */
+  opacity: 0.6; /* Torna o botão translúcido */
+}
+
+button:hover {
+  background: #0056b3; /* Cor de fundo do botão ao passar o mouse */
+}
+
+/* pseudo-elemento */
+button::after {
+  content: ""; /* Conteúdo vazio para o pseudo-elemento */
+  position: absolute; /* Posição absoluta em relação ao botão */
+  top: 0; /* Alinha ao topo do botão */
+  left: -100%; /* Inicialmente fora da tela à esquerda */
+  width: 100%; /* Largura total do botão */
+  height: 100%; /* Altura total do botão */
+  background: rgba(255, 255, 255, 0.2); /* Fundo semi-transparente */
+  transition: left 0.4s ease; /* Transição suave para a posição */
+}
+
+button:hover::after {
+  left: 0; /* Move o pseudo-elemento para a posição inicial ao passar o mouse */
+}
+
+/* =========================
+   TABELA
+========================= */
+.table-section h2 {
+  margin-bottom: 12px; /* Espaçamento inferior de 12px para separar do título da seção */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse; /* Remove espaçamento entre células */
+  font-size: 14px; /* Tamanho da fonte da tabela */
+  overflow: hidden; /* Esconde overflow (transbordamento) para bordas arredondadas */
+  border-radius: 8px; /* Bordas arredondadas da tabela */
+}
+
+/* cabeçalho */
+thead th {
+  text-align: left; /* Alinha o texto à esquerda */
+  padding: 12px; /* Padding interno de 12px */
+  background: #f1f3f5; /* Cor de fundo do cabeçalho */
+  font-weight: 600; /* Peso da fonte do cabeçalho */
+}
+
+/* células */
+tbody td {
+  padding: 12px; /* Padding interno de 12px */
+  border-bottom: 1px solid #eee; /* Borda inferior das células */
+}
+
+/* zebra striping */
+tbody tr:nth-child(even) {
+  background: #fafafa; /* Cor de fundo para linhas pares (zebra striping) */
+}
+
+/* hover */
+tbody tr:hover {
+  background: #e9f2ff; /* Cor de fundo ao passar o mouse */
+  transition: background 0.2s ease; /* Transição suave para a cor de fundo */
+}

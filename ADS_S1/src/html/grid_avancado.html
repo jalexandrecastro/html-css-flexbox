@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Grid Column e Row</title>
+
+    <style>
+        .container {
+
+            display: grid;
+
+            /* Define 4 colunas de tamanho igual (1fr) e 3 linhas de 150px cada */
+            grid-template-columns: repeat(4, 1fr);
+
+            /* Define 3 linhas de 150px cada */
+            grid-template-rows: 150px 150px 150px;
+
+            gap: 10px;
+
+            border: 3px solid black;
+
+            padding: 10px;
+
+        }
+
+        .item {
+            border: 2px solid blue;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        /*
+      Ocupa da coluna 1 até a 3
+    */
+        .item1 {
+            grid-column: 1 / 3;
+        }
+
+        /*
+      Ocupa da linha 2 até a 4
+    */
+        .item2 {
+            grid-row: 2 / 4;
+        }
+
+        /*
+      Usa span para ocupar 2 colunas
+    */
+        .item3 {
+            grid-column: span 2;
+        }
+
+        /*
+      Usa span para ocupar
+      2 linhas e 2 colunas
+    */
+        .item4 {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="item item1">1</div>
+        <div class="item item2">2</div>
+        <div class="item item3">3</div>
+        <div class="item item4">4</div>
+
+        <div class="item">5</div>
+        <div class="item">6</div>
+        <div class="item">7</div>
+        <div class="item">8</div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Cadastro de Produtos</title>
+    <link rel="stylesheet" href="../css/style_avancado_2.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Cadastro de Produtos</h1>
+            <p class="subtitle">Gerencie os produtos cadastrados no sistema</p>
+        </header>
+
+        <section class="form-section">
+            <h2>Novo Produto</h2>
+
+            <form>
+                <div class="field">
+                    <label>Nome do Produto</label>
+                    <input type="text" placeholder="Ex: Notebook" />
+                </div>
+
+                <div class="field">
+                    <label>Categoria</label>
+                    <select>
+                        <option>Eletrônicos</option>
+                        <option>Roupas</option>
+                        <option>Alimentos</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Preço</label>
+                    <input type="number" placeholder="R$ 0,00" />
+                </div>
+
+                <div class="field">
+                    <label>Data de Cadastro</label>
+                    <input type="date" />
+                </div>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <h2>Produtos Cadastrados</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Categoria</th>
+                        <th>Preço</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Notebook</td>
+                        <td>Eletrônicos</td>
+                        <td>R$ 3500</td>
+                        <td><span class="status ativo">Disponível</span></td>
+                    </tr>
+                    <tr>
+                        <td>Camiseta</td>
+                        <td>Roupas</td>
+                        <td>R$ 80</td>
+                        <td><span class="status inativo">Indisponível</span></td>
+                    </tr>
+                    <tr>
+                        <td>Arroz</td>
+                        <td>Alimentos</td>
+                        <td>R$ 25</td>
+                        <td><span class="status ativo">Disponível</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+body {
+	font-size: 36px;
+}
+
+/* FLEX CONTAINER */
+.container {
+	display: flex;
+
+	/* direção principal */
+	flex-direction: row;
+
+	/* alinhamento no eixo principal */
+	justify-content: space-around;
+
+	/* alinhamento no eixo transversal */
+	align-items: center;
+
+	/* quebra de linha */
+	flex-wrap: wrap;
+
+	/* espaçamento */
+	gap: 20px;
+
+	height: 500px;
+
+	border: 4px solid black;
+
+	padding: 20px;
+}
+
+/* FLEX ITEMS */
+.item {
+	width: 400px;
+	height: 100px;
+
+	border: 2px solid blue;
+
+	font-size: 30px;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+/*Cresce mais*/
+.item1 {
+	flex-grow: 1;
+}
+
+/*Cresce o dobro*/
+.item2 {
+	flex-grow: 2;
+}
+
+/*Tamanho inicial*/
+.item3 {
+	flex-basis: 200px;
+}
+
+/*Não encolhe*/
+.item4 {
+	flex-shrink: 0;
+}
+
+/*Alinhamento individual*/
+.item5 {
+	align-self: flex-start;
+}
+
+/*Ordem personalizada*/
+.item6 {
+	order: -1;
+}

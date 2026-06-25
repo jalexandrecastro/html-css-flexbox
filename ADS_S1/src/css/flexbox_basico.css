@@ -1,0 +1,5 @@
+.container {
+	font-size: 36px;
+	display: flex;
+	flex-direction: row-reverse;
+}

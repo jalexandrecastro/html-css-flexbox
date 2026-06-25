@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Site Semântico com Navegação</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #555;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: flex-start;
+        }
+
+        .menu-lateral {
+            width: 220px;
+            padding: 20px;
+            background: #f0f0f0;
+            position: sticky;
+            top: 0;
+            min-height: 100vh;
+        }
+
+        .menu-lateral nav {
+            position: static;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            padding: 0;
+            text-align: left;
+            background: transparent;
+        }
+
+        .menu-lateral nav a {
+            color: #333;
+            margin: 0;
+        }
+
+        .conteudo-principal {
+            flex: 1;
+        }
+
+        section {
+            padding: 60px 20px;
+            min-height: 100vh;
+        }
+
+        #home {
+            background: #f4f4f4;
+        }
+
+        #sobre {
+            background: #fd9797;
+        }
+
+        #servicos {
+            background: #98faea;
+        }
+
+        #contato {
+            background: #7e5d5d;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Meu Site</h1>
+        <p>Exemplo com HTML Semântico</p>
+    </header>
+
+    <!-- Navegação -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- <aside class="menu-lateral">
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </aside> -->
+
+        <div class="conteudo-principal">
+            <section id="home">
+                <h2>Home</h2>
+                <p>Bem-vindo ao meu site!</p>
+            </section>
+
+            <section id="sobre">
+                <h2>Sobre</h2>
+                <article>
+                    <p>Somos uma empresa de tecnologia focada em inovação.</p>
+                </article>
+            </section>
+
+            <section id="servicos">
+                <h2>Serviços</h2>
+
+                <article>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Criação de sistemas e sites modernos.</p>
+                </article>
+
+                <article>
+                    <h3>Consultoria</h3>
+                    <p>Auxiliamos na transformação digital.</p>
+                </article>
+            </section>
+
+            <section id="contato">
+                <h2>Contato</h2>
+
+                <aside>
+                    <p>Email: contato@meusite.com</p>
+                    <p>Telefone: (00) 0000-0000</p>
+                </aside>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2026 - Meu Site</p>
+    </footer>
+</body>
+
+</html>

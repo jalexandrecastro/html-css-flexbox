@@ -1,0 +1,6 @@
+.container {
+	font-size: 36px;
+	display: grid;
+	grid-template-rows: 100px 100px;
+	grid-template-columns: 200px 200px;
+}

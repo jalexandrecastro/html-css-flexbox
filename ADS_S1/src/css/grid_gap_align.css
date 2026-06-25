@@ -1,0 +1,21 @@
+.container {
+	font-size: 76px;
+	display: grid;
+	grid-template-rows: 150px 150px;
+	grid-template-columns: 150px 150px 150px;
+	gap: 20px;
+	height: 97vh;
+	/* height: 800px; */
+	border: 3px solid black;
+	justify-items: end;
+	align-items: end;
+	justify-content: right;
+	align-content: end;
+}
+
+.item {
+	width: 80px;
+	height: 80px;
+	border: 2px solid blue;
+	color: blue;
+}
